@@ -1,5 +1,6 @@
 # 💫 About Me:
-# Hi, I'm Vishal Singh<br>I'm a Fullstack Developer  focused on building scalable  web applications, backend systems, data tools etc. I enjoy writing clean, maintainable code and solving real-world engineering problems.<br><br>
+# Hi, I'm Vishal Singh<br>I'm a Fullstack Developer from 🇮🇳.
+Focused on building scalable  web applications, backend systems, data tools etc. I enjoy writing clean, maintainable code and solving real-world engineering problems.<br><br>
 
 
 ## 🌐 Socials:
