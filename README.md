@@ -4,7 +4,7 @@ Focused on building scalable  web applications, backend systems, data tools etc.
 
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/vishal-singh-978978397) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/vishal-singh-978978397) 
 
 <!-- Snake Game Repo View -->
 
